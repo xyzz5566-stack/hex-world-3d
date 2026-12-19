@@ -1,0 +1,26 @@
+; HexWorld3D — 六角 3D 地形原型
+; Compatibility 渲染（Web 版相容）、直式手機視窗
+config_version=5
+
+[application]
+
+config/name="HexWorld3D"
+config/description="六角 3D 地形原型：KayKit 森林素材 + MultiMesh 六角格"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/handheld/orientation=1
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.55, 0.68, 0.78, 1)
+anti_aliasing/quality/msaa_3d=2

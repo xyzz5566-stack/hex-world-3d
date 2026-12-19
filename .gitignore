@@ -1,0 +1,11 @@
+# Godot 產生檔
+.godot/
+android/build/
+*.tmp
+
+# 建置輸出
+build/
+
+# 系統檔
+.DS_Store
+Thumbs.db
